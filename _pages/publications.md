@@ -13,9 +13,12 @@ author_profile: true
 <ol reversed>
 <h1>2026</h1>
 <li>
-Huajie Wen, Rashid Khan, Inayatul Haq, Lixin Liang, Lin Lin, Tao Wang, Yongsheng Liang* , Bingding Huang*. TGF-Net: Tri-Gated Fusion Network for Coarse-to-Fine Unsupervised Deformable Medical Image Registration. Journal of Computational Design and Engineering, 2026. qwag093 <a href="paper/2026/099_TGFNet.pdf" target="_blank">[PDF]</a> 
+Huajie Wen, Rashid Khan, Inayatul Haq, Lixin Liang, Lin Lin, Tao Wang, Yongsheng Liang* , Bingding Huang*. TGF-Net: Tri-Gated Fusion Network for Coarse-to-Fine Unsupervised Deformable Medical Image Registration. Journal of Computational Design and Engineering, 2026. qwag093 <a href="paper/2026/100_TGFNet.pdf" target="_blank">[PDF]</a> 
 <li>
-Huajie Wen, Lixin Liang, Rashid Khan, Inayatul Haq, Kai Chen Lin Lin, YongSheng Liang*, Bingding Huang*. Learning Dynamic Affinity Diffusion for Multi-Contrast MRI Super-Resolution via Implicit Neural Representations. NeuroImage.  2026. 343:122324 <a href="paper/2026/098_MRIsuperresolution.pdf" target="_blank">[PDF]</a> 
+Huajie Wen, Lixin Liang, Rashid Khan, Inayatul Haq, Kai Chen Lin Lin, YongSheng Liang*, Bingding Huang*. Learning Dynamic Affinity Diffusion for Multi-Contrast MRI Super-Resolution via Implicit Neural Representations. NeuroImage.  2026. 343:122324 <a href="paper/2026/099_MRIsuperresolution.pdf" target="_blank">[PDF]</a>
+
+<li>
+Pin Cui*, Shu Xu, Xiaohui Lin, Shiyi Song, Bingding Huang, Zhiming Xu*. Clinical translation of liquid biopsy in early cancer screening: biofluid selection, model construction, and clinical validation. Frontiers in Oncology. 2026. 13:1946352.  <a href="paper/2026/098_fronc.pdf" target="_blank">[PDF]</a>
 
 <li>
 Donglai Shen, Shoupeng Li, Zhi Li, Haomin Liang, Wei Zhu, Hairui Chen, Jisong Tian, Wei Wang, Xu Zhang*, Bingding Huang*, Haixing Mai*. First-in-clinical Evaluation of Dual Contrast-enhanced Ultrasound-guided PCNL: A Multicenter Randomized Trial Versus Fluoroscopy. European Urology Focus. 2026.  <a href="paper/2026/097_First_in_clinical.pdf" target="_blank">[PDF]</a> 
